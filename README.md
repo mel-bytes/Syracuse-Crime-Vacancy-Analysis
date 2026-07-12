@@ -38,5 +38,5 @@ foot traffic, and economic conditions all play important roles
 - matplotlib
 
 ## Author
-Melissa Nare
+Melissa Nare,
 Syracuse University
