@@ -1,0 +1,30 @@
+neighborhood,crime_count,vacant_properties,most_common_crime
+Northside,975,177,LARCENY
+Lakefront,483,2,LARCENY
+Brighton,456,244,LARCENY
+Southside,407,102,LARCENY
+Eastwood,326,85,LARCENY
+Near Eastside,325,19,LARCENY
+Prospect Hill,322,19,LARCENY
+Near Westside,302,120,LARCENY
+Park Ave,295,68,LARCENY
+Washington Square,262,66,LARCENY
+Salt Springs,247,53,LARCENY
+Southwest,227,92,LARCENY
+University Hill,210,7,LARCENY
+Downtown,168,6,LARCENY
+Hawley Green,167,23,LARCENY
+Lincoln Hill,154,65,LARCENY
+Skunk City,146,40,LARCENY
+Westcott,144,24,LARCENY
+Court-Woodlawn,126,43,LARCENY
+Elmwood,119,83,LARCENY
+South Valley,116,33,LARCENY
+North Valley,106,54,LARCENY
+Outer Comstock,104,19,LARCENY
+Meadowbrook,85,13,LARCENY
+Tipp Hill,61,40,MV THEFT
+Far Westside,40,36,BURGLARY
+Sedgwick,32,13,LARCENY
+University Neighborhood,9,12,MV THEFT
+Strathmore,4,49,MV THEFT
