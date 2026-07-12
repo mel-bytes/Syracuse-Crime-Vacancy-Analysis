@@ -40,4 +40,3 @@ foot traffic, and economic conditions all play important roles
 ## Author
 Melissa Nare
 Syracuse University
-IST652: Scripting for Data Analysis
